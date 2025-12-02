@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SCRIBUSUTF8NEW Version="1.6.4">
+    <DOCUMENT ANZPAGES="2" PAGEWIDTH="1190.55118110236" PAGEHEIGHT="425.196850393701" BORDERLEFT="0" BORDERRIGHT="0" BORDERTOP="0" BORDERBOTTOM="0" PRESET="0" BleedTop="5.66929133858268" BleedLeft="5.66929133858268" BleedRight="5.66929133858268" BleedBottom="5.66929133858268" ORIENTATION="1" PAGESIZE="Custom" FIRSTNUM="1" BOOK="0" AUTOSPALTEN="1" ABSTSPALTEN="11" UNITS="1" DFONT="Arial Regular" DSIZE="12" DCOL="1" DGAP="0" TabFill="" TabWidth="36" TextDistLeft="0" TextDistRight="0" TextDistBottom="0" TextDistTop="0" FirstLineOffset="1" AUTHOR="" COMMENTS="" KEYWORDS="" PUBLISHER="" DOCDATE="" DOCTYPE="" DOCFORMAT="" DOCIDENT="" DOCSOURCE="" DOCLANGINFO="" DOCRELATION="" DOCCOVER="" DOCRIGHTS="" DOCCONTRIB="" TITLE="" SUBJECT="" VHOCH="33" VHOCHSC="66" VTIEF="33" VTIEFSC="66" VKAPIT="75" BASEGRID="14.4" BASEO="0" AUTOL="100" UnderlinePos="-1" UnderlineWidth="-1" StrikeThruPos="-1" StrikeThruWidth="-1" GROUPC="2" HCMS="0" DPSo="0" DPSFo="0" DPuse="0" DPgam="0" DPbla="1" DPPr="ISO Coated v2 300% (basICColor)" DPIn="sRGB display profile (ICC v2.2)" DPInCMYK="ISO Coated v2 300% (basICColor)" DPIn2="sRGB display profile (ICC v2.2)" DPIn3="ISO Coated v2 300% (basICColor)" DISc="1" DIIm="0" ALAYER="0" LANGUAGE="en_US" AUTOMATIC="1" AUTOCHECK="0" GUIDELOCK="0" SnapToGuides="1" SnapToGrid="0" SnapToElement="1" MINGRID="20.0012598425197" MAJGRID="100.00062992126" SHOWGRID="0" SHOWGUIDES="1" showcolborders="1" SHOWFRAME="0" SHOWControl="0" SHOWLAYERM="0" SHOWMARGIN="1" SHOWBASE="0" SHOWPICT="1" SHOWLINK="0" rulerMode="1" showrulers="1" showBleed="1" rulerXoffset="0" rulerYoffset="0" GuideRad="10" GRAB="4" POLYC="4" POLYF="0.502045814642449" POLYR="0" POLYIR="0" POLYCUR="0" POLYOCUR="0" POLYS="0" arcStartAngle="30" arcSweepAngle="300" spiralStartAngle="0" spiralEndAngle="1080" spiralFactor="1.2" AutoSave="1" AutoSaveTime="600000" AutoSaveCount="1" AutoSaveKeep="0" AUtoSaveInDocDir="1" AutoSaveDir="" ScratchBottom="20.0012598425197" ScratchLeft="100.00062992126" ScratchRight="100.00062992126" ScratchTop="20.0012598425197" GapHorizontal="0" GapVertical="40.0025196850394" StartArrow="0" EndArrow="0" PEN="Black" BRUSH="None" PENLINE="Black" PENTEXT="Black" StrokeText="Black" TextBackGround="None" TextLineColor="None" TextBackGroundShade="100" TextLineShade="100" TextPenShade="100" TextStrokeShade="100" STIL="1" STILLINE="1" WIDTH="1" WIDTHLINE="1" PENSHADE="100" LINESHADE="100" BRUSHSHADE="100" CPICT="None" PICTSHADE="100" CSPICT="None" PICTSSHADE="100" PICTSCX="1" PICTSCY="1" PSCALE="1" PASPECT="1" EmbeddedPath="0" HalfRes="1" dispX="10.0006299212598" dispY="10.0006299212598" constrain="15" MINORC="#00ff00" MAJORC="#00ff00" GuideC="#000080" BaseC="#c0c0c0" renderStack="2 0 4 1 3" GridType="0" PAGEC="#ffffff" MARGC="#0000ff" RANDF="0" currentProfile="PDF 1.4" calligraphicPenFillColor="Black" calligraphicPenLineColor="Black" calligraphicPenFillColorShade="100" calligraphicPenLineColorShade="100" calligraphicPenLineWidth="1" calligraphicPenAngle="0" calligraphicPenWidth="10" calligraphicPenStyle="1">
+        <CheckProfile Name="PDF 1.3" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.4" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.5" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.6" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-1a" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="1" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-3" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="1" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-4" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="1" checkFontNotEmbedded="1" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PostScript" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="0" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <COLOR NAME="Black" SPACE="CMYK" C="0" M="0" Y="0" K="100"/>
+        <COLOR NAME="Dark grey" SPACE="RGB" R="36" G="36" B="36"/>
+        <COLOR NAME="FromSVG#000000" SPACE="RGB" R="0" G="0" B="0"/>
+        <COLOR NAME="FromSVG#252525" SPACE="RGB" R="37" G="37" B="37"/>
+        <COLOR NAME="FromSVG#363636" SPACE="RGB" R="54" G="54" B="54"/>
+        <COLOR NAME="FromSVG#b7b7b7" SPACE="RGB" R="183" G="183" B="183"/>
+        <COLOR NAME="FromSVG#c5c5c5" SPACE="RGB" R="197" G="197" B="197"/>
+        <COLOR NAME="FromSVG#ffb000" SPACE="RGB" R="255" G="176" B="0"/>
+        <COLOR NAME="FromSVG#ffbb00" SPACE="RGB" R="255" G="187" B="0"/>
+        <COLOR NAME="FromSVG#ffffff" SPACE="RGB" R="255" G="255" B="255"/>
+        <COLOR NAME="Light grey" SPACE="RGB" R="238" G="238" B="238"/>
+        <COLOR NAME="Mid grey" SPACE="RGB" R="228" G="228" B="228"/>
+        <COLOR NAME="Mid2 grey" SPACE="RGB" R="183" G="183" B="183"/>
+        <COLOR NAME="Primary purple" SPACE="RGB" R="255" G="46" B="119"/>
+        <COLOR NAME="Really dark grey" SPACE="RGB" R="25" G="25" B="25"/>
+        <COLOR NAME="Registration" SPACE="CMYK" C="100" M="100" Y="100" K="100" Register="1"/>
+        <COLOR NAME="Rich Black" SPACE="CMYK" C="60" M="40" Y="40" K="100"/>
+        <COLOR NAME="White" SPACE="CMYK" C="0" M="0" Y="0" K="0"/>
+        <COLOR NAME="Yellow" SPACE="RGB" R="255" G="187" B="0"/>
+        <HYPHEN/>
+        <CHARSTYLE CNAME="Default Character Style" DefaultStyle="1" FONT="Arial Regular" FONTSIZE="11" FONTFEATURES="" FEATURES="inherit" FCOLOR="Black" FSHADE="100" HyphenWordMin="3" SCOLOR="Black" BGCOLOR="None" BGSHADE="100" SSHADE="100" TXTSHX="5" TXTSHY="-5" TXTOUT="1" TXTULP="-0.1" TXTULW="-0.1" TXTSTP="-0.1" TXTSTW="-0.1" SCALEH="100" SCALEV="100" BASEO="0" KERN="0" wordTrack="1" LANGUAGE="en_US"/>
+        <STYLE NAME="Default Paragraph Style" DefaultStyle="1" ALIGN="0" DIRECTION="0" LINESPMode="0" LINESP="11.6" INDENT="0" RMARGIN="0" FIRST="0" VOR="0" NACH="0" ParagraphEffectOffset="0" DROP="0" DROPLIN="2" Bullet="0" Numeration="0" HyphenConsecutiveLines="2" BCOLOR="None" BSHADE="100" CPARENT="Default Character Style"/>
+        <STYLE NAME="vertical titles" ALIGN="0" DIRECTION="0" LINESPMode="0" LINESP="1" FONT="Arial Black Regular" FONTSIZE="28" FONTFEATURES="-liga,-clig" LANGUAGE="en_US"/>
+        <TableStyle NAME="Default Table Style" DefaultStyle="1" FillColor="None" FillShade="100">
+            <TableBorderLeft>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderLeft>
+            <TableBorderRight>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderRight>
+            <TableBorderTop>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderTop>
+            <TableBorderBottom>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderBottom>
+        </TableStyle>
+        <CellStyle NAME="Default Cell Style" DefaultStyle="1" FillColor="None" FillShade="100" LeftPadding="1" RightPadding="1" TopPadding="1" BottomPadding="1">
+            <TableBorderLeft>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderLeft>
+            <TableBorderRight>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderRight>
+            <TableBorderTop>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderTop>
+            <TableBorderBottom>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderBottom>
+        </CellStyle>
+        <LAYERS NUMMER="0" LEVEL="0" NAME="Background" SICHTBAR="1" DRUCKEN="1" EDIT="1" SELECT="0" FLOW="1" TRANS="1" BLEND="0" OUTL="0" LAYERC="#000000"/>
+        <Printer firstUse="1" toFile="0" useAltPrintCommand="0" outputSeparations="0" useSpotColors="1" useColor="1" mirrorH="0" mirrorV="0" useICC="0" doGCR="0" doClip="0" setDevParam="0" useDocBleeds="1" cropMarks="0" bleedMarks="0" registrationMarks="0" colorMarks="0" includePDFMarks="1" PSLevel="3" PrintEngine="3" markLength="20.0013" markOffset="0" BleedTop="5.66929133858268" BleedLeft="5.66929133858268" BleedRight="5.66929133858268" BleedBottom="5.66929133858268" printer="HP_LaserJet_100_colorMFP_M175nw__1644A2_" filename="" separationName="All" printerCommand=""/>
+        <PDF firstUse="0" Thumbnails="0" Articles="0" Bookmarks="0" Compress="1" CMethod="0" Quality="0" EmbedPDF="0" MirrorH="0" MirrorV="0" Clip="0" rangeSel="0" rangeTxt="" RotateDeg="0" PresentMode="0" RecalcPic="0" FontEmbedding="0" Grayscale="0" RGBMode="1" UseProfiles="0" UseProfiles2="0" Binding="0" PicRes="300" Resolution="300" Version="14" Intent="1" Intent2="0" SolidP="sRGB display profile (ICC v2.2)" ImageP="sRGB display profile (ICC v2.2)" PrintP="ISO Coated v2 300% (basICColor)" InfoString="" BTop="0" BLeft="0" BRight="0" BBottom="0" useDocBleeds="1" cropMarks="0" bleedMarks="0" registrationMarks="0" colorMarks="0" docInfoMarks="0" markLength="20.0012598425197" markOffset="0" ImagePr="0" PassOwner="" PassUser="" Permissions="-4" Encrypt="0" UseLayers="0" UseLpi="0" UseSpotColors="1" doMultiFile="0" displayBookmarks="0" displayFullscreen="0" displayLayers="0" displayThumbs="0" hideMenuBar="0" hideToolBar="0" fitWindow="0" openAfterExport="0" PageLayout="0" openAction="">
+            <Subset Name="Arial Black Regular"/>
+            <Subset Name="Arial Bold"/>
+            <Subset Name="Arial Regular"/>
+            <LPI Color="" Frequency="133" Angle="45" SpotFunction="3"/>
+            <LPI Color="Black" Frequency="133" Angle="45" SpotFunction="3"/>
+            <LPI Color="Cyan" Frequency="133" Angle="105" SpotFunction="3"/>
+            <LPI Color="Magenta" Frequency="133" Angle="75" SpotFunction="3"/>
+            <LPI Color="Yellow" Frequency="133" Angle="90" SpotFunction="3"/>
+        </PDF>
+        <DocItemAttributes/>
+        <TablesOfContents/>
+        <NotesStyles>
+            <notesStyle Name="Default" Start="1" Endnotes="0" Type="Type_1_2_3" Range="0" Prefix="" Suffix=")" AutoHeight="1" AutoWidth="1" AutoRemove="1" AutoWeld="1" SuperNote="1" SuperMaster="1" MarksStyle="" NotesStyle=""/>
+        </NotesStyles>
+        <PageSets>
+            <Set Name="Single Page" FirstPage="0" Rows="1" Columns="1"/>
+            <Set Name="Facing Pages" FirstPage="0" Rows="1" Columns="2">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+            <Set Name="3-Fold" FirstPage="0" Rows="1" Columns="3">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Middle"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+            <Set Name="4-Fold" FirstPage="0" Rows="1" Columns="4">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Middle Left"/>
+                <PageNames Name="Middle Right"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+        </PageSets>
+        <Sections>
+            <Section Number="0" Name="Section 1" From="0" To="1" Type="Type_1_2_3" Start="1" Reversed="0" Active="1" FillChar="0" FieldWidth="0"/>
+        </Sections>
+        <MASTERPAGE PAGEXPOS="100.00062992126" PAGEYPOS="20.0012598425197" PAGEWIDTH="1190.55118110236" PAGEHEIGHT="425.196850393701" BORDERLEFT="0" BORDERRIGHT="0" BORDERTOP="0" BORDERBOTTOM="0" NUM="0" NAM="Normal Left" MNAM="" Size="Custom" Orientation="1" LEFT="1" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <MASTERPAGE PAGEXPOS="100.00062992126" PAGEYPOS="20.0012598425197" PAGEWIDTH="1190.55118110236" PAGEHEIGHT="425.196850393701" BORDERLEFT="0" BORDERRIGHT="0" BORDERTOP="0" BORDERBOTTOM="0" NUM="1" NAM="Normal Right" MNAM="" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100.00062992126" PAGEYPOS="20.0012598425197" PAGEWIDTH="1190.55118110236" PAGEHEIGHT="425.196850393701" BORDERLEFT="0" BORDERRIGHT="0" BORDERTOP="0" BORDERBOTTOM="0" NUM="0" NAM="" MNAM="Normal Left" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="893.164 " HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100.00062992126" PAGEYPOS="485.20062992126" PAGEWIDTH="1190.55118110236" PAGEHEIGHT="425.196850393701" BORDERLEFT="0" BORDERRIGHT="0" BORDERTOP="0" BORDERBOTTOM="0" NUM="1" NAM="" MNAM="Normal Right" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="297.388 " HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGEOBJECT XPOS="92.5110531020387" YPOS="14.331968503937" OwnPage="0" ItemID="1094112121" PTYPE="6" WIDTH="314.716265136601" HEIGHT="436.535433070866" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PCOLOR="Dark grey" PLINEART="1" path="M0 0 L314.716 0 L314.716 436.535 L0 436.535 L0 0 Z" copath="M0 0 L314.716 0 L314.716 436.535 L0 436.535 L0 0 Z" gXpos="92.5110531020387" gYpos="14.331968503937" gWidth="298.138" gHeight="436.535433070866" LAYER="0"/>
+        <PAGEOBJECT XPOS="398.13862992126" YPOS="14.331968503937" OwnPage="0" ItemID="1093990265" PTYPE="6" WIDTH="297.63779527559" HEIGHT="436.535433070866" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PCOLOR="Really dark grey" PLINEART="1" path="M0 0 L297.638 0 L297.638 436.535 L0 436.535 L0 0 Z" copath="M0 0 L297.638 0 L297.638 436.535 L0 436.535 L0 0 Z" gXpos="398.13862992126" gYpos="14.331968503937" gWidth="297.63779527559" gHeight="436.535433070866" LAYER="0"/>
+        <PAGEOBJECT XPOS="695.776220472441" YPOS="14.331968503937" OwnPage="0" ItemID="1094047097" PTYPE="6" WIDTH="600.944881889764" HEIGHT="436.535433070866" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PCOLOR="Yellow" PLINEART="1" path="M0 0 L600.945 0 L600.945 436.535 L0 436.535 L0 0 Z" copath="M0 0 L600.945 0 L600.945 436.535 L0 436.535 L0 0 Z" gXpos="695.776220472442" gYpos="14.331968503937" gWidth="0" gHeight="0" LAYER="0"/>
+        <PAGEOBJECT XPOS="695.27581102362" YPOS="479.531338582677" OwnPage="1" ItemID="1094041465" PTYPE="6" WIDTH="297.638" HEIGHT="436.535433070866" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PCOLOR="Light grey" PLINEART="1" path="M0 0 L297.638 0 L297.638 436.535 L0 436.535 L0 0 Z" copath="M0 0 L297.638 0 L297.638 436.535 L0 436.535 L0 0 Z" gXpos="695.27581102362" gYpos="479.531338582677" gWidth="297.638" gHeight="436.535433070866" LAYER="0"/>
+        <PAGEOBJECT XPOS="992.913811023621" YPOS="479.531338582677" OwnPage="1" ItemID="1094035833" PTYPE="6" WIDTH="303.307291338584" HEIGHT="436.535433070866" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PCOLOR="Mid grey" PLINEART="1" path="M0 0 L303.307 0 L303.307 436.535 L0 436.535 L0 0 Z" copath="M0 0 L303.307 0 L303.307 436.535 L0 436.535 L0 0 Z" gXpos="992.913811023621" gYpos="479.531338582677" gWidth="297.638" gHeight="436.535433070866" LAYER="0"/>
+        <PAGEOBJECT XPOS="163.213228346457" YPOS="52.5996850393701" OwnPage="0" ItemID="1094030201" PTYPE="4" WIDTH="207.212598425197" HEIGHT="295.608188976378" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L207.213 0 L207.213 295.608 L0 295.608 L0 0 Z" copath="M0 0 L207.213 0 L207.213 295.608 L0 295.608 L0 0 Z" gXpos="163.213228346457" gYpos="52.5996850393701" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle LINESP="11.6" CPARENT="Default Character Style" FCOLOR="White"/>
+                <ITEXT CPARENT="Default Character Style" FCOLOR="White" CH="Bitcoin requires some study to grasp its full potential, but the effort is worthwhile. Understanding how it works, from its fixed supply and proof of work to the Lightning Network and self-custody, empowers you to use it confidently and appreciate why it's revolutionary money."/>
+                <para LINESP="11.6"/>
+                <para LINESP="11.6"/>
+                <ITEXT CPARENT="Default Character Style" FCOLOR="White" CH="The good news: many books and abundant free resources exist to guide your learning journey. You can access podcasts, videos, and online communities that answer questions and share experiences daily."/>
+                <para LINESP="11.6"/>
+                <para LINESP="11.6"/>
+                <ITEXT CPARENT="Default Character Style" FCOLOR="White" CH="The Bitcoin community embraces the ethos &quot;Don't trust, verify&quot;, encouraging everyone to learn independently and think critically. As you study Bitcoin's properties, economics, and technology, you'll discover why millions worldwide consider it the most important monetary innovation in history. Your financial sovereignty begins with education, and that education can start today."/>
+                <trail LINESP="11.6"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="114.740787401575" YPOS="425.355590551181" OwnPage="0" ItemID="1094024569" PTYPE="4" WIDTH="272.447782214707" HEIGHT="29.4241725085797" FRTYPE="0" CLIPEDIT="0" ROT="270" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L272.448 0 L272.448 29.4242 L0 29.4242 L0 0 Z" copath="M0 0 L272.448 0 L272.448 29.4242 L0 29.4242 L0 0 Z" gXpos="114.740787401575" gYpos="425.355590551181" gWidth="0" gHeight="0" GRExtM="3" GRTYPM="1" GRSTARTXM="0" GRSTARTYM="0" GRENDXM="272.447782214706" GRENDYM="0" GRFOCALXM="0" GRFOCALYM="0" GRSCALEM="1" GRSKEWM="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle LINESP="1" ParagraphEffectOffset="0" ParagraphEffectIndent="0" DROP="0" Bullet="0" Numeration="0"/>
+                <ITEXT FONT="Arial Black Regular" FCOLOR="White" FSHADE="100" CH="LEARNING"/>
+                <trail PARENT="vertical titles" LINESPMode="0" ParagraphEffectOffset="0" ParagraphEffectIndent="0" DROP="0" Bullet="0" Numeration="0"/>
+            </StoryText>
+            <M_CSTOP RAMP="0" NAME="Black" SHADE="100" TRANS="1"/>
+            <M_CSTOP RAMP="1" NAME="Black" SHADE="100" TRANS="1"/>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="114.740787401575" YPOS="434.227537844279" OwnPage="0" ItemID="1094018937" PTYPE="6" WIDTH="20.6929133858268" HEIGHT="16.4639914415961" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR="White" PLINEART="1" path="M0 0 L20.6929 0 L20.6929 16.464 L0 16.464 L0 0 Z" copath="M0 0 L20.6929 0 L20.6929 16.464 L0 16.464 L0 0 Z" gXpos="114.740787401575" gYpos="434.227537844279" gWidth="0" gHeight="0" LAYER="0"/>
+        <PAGEOBJECT XPOS="308.517165354331" YPOS="360.498897637795" OwnPage="0" ItemID="1094092665" PTYPE="7" WIDTH="59.5275590551181" HEIGHT="59.5275590551181" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.99999993989" PCOLOR="FromSVG#ffffff" PLINEART="1" TEXTFLOWMODE="1" path="M0 16.6686 L0 0 L16.668 0 L16.668 16.6686 L0 16.6686 M14.2868 2.38225 L2.3811 2.38225 L2.3811 14.2863 L14.2868 14.2863 L14.2868 2.38225 M4.7622 11.9065 L4.7622 4.76211 L11.9057 4.76211 L11.9057 11.9065 L4.7622 11.9065 M42.861 16.6686 L42.861 0 L59.5275 0 L59.5275 16.6686 L42.861 16.6686 M57.1476 2.38225 L45.2409 2.38225 L45.2409 14.2863 L57.1476 14.2863 L57.1476 2.38225 M47.6232 11.9065 L47.6232 4.76211 L54.7653 4.76211 L54.7653 11.9065 L47.6232 11.9065 M14.2868 23.8106 L16.668 23.8106 L16.668 26.1928 L14.2868 26.1928 L14.2868 23.8106 M4.7622 28.5727 L4.7622 19.0484 L16.668 19.0484 L16.668 21.4307 L14.2868 21.4307 L14.2868 23.8106 L9.52441 23.8106 L9.52441 28.5727 L4.7622 28.5727 M7.14331 38.0969 L7.14331 40.4791 L4.7622 40.4791 L4.7622 38.0969 L7.14331 38.0969 M0 40.4791 L0 26.1928 L2.3811 26.1928 L2.3811 30.9549 L11.9057 30.9549 L11.9057 40.4791 L9.52441 40.4791 L9.52441 38.0969 L7.14331 38.0969 L7.14331 35.717 L9.52441 35.717 L9.52441 33.3348 L2.3811 33.3348 L2.3811 40.4791 L0 40.4791 M23.8113 7.14436 L26.1924 7.14436 L26.1924 9.52422 L23.8113 9.52422 L23.8113 7.14436 M26.1924 16.6686 L23.8113 16.6686 L23.8113 14.2863 L26.1924 14.2863 L26.1924 16.6686 M23.8113 16.6686 L23.8113 23.8106 L19.0491 23.8106 L19.0491 21.4307 L21.4302 21.4307 L21.4302 19.0484 L19.0491 19.0484 L19.0491 4.76211 L23.8113 4.76211 L23.8113 7.14436 L21.4302 7.14436 L21.4302 11.9065 L23.8113 11.9065 L23.8113 14.2863 L21.4302 14.2863 L21.4302 16.6686 L23.8113 16.6686 M38.0988 2.38225 L38.0988 0 L40.4787 0 L40.4787 2.38225 L38.0988 2.38225 M38.0988 11.9065 L38.0988 9.52422 L30.9543 9.52422 L30.9543 7.14436 L33.3366 7.14436 L33.3366 4.76211 L26.1924 4.76211 L26.1924 2.38225 L30.9543 2.38225 L30.9543 0 L33.3366 0 L33.3366 2.38225 L38.0988 2.38225 L38.0988 4.76211 L35.7165 4.76211 L35.7165 7.14436 L40.4787 7.14436 L40.4787 11.9065 L38.0988 11.9065 M38.0988 14.2863 L40.4787 14.2863 L40.4787 19.0484 L38.0988 19.0484 L38.0988 14.2863 M35.7165 14.2863 L35.7165 11.9065 L38.0988 11.9065 L38.0988 14.2863 L35.7165 14.2863 M47.6232 23.8106 L52.3854 23.8106 L52.3854 26.1928 L47.6232 26.1928 L47.6232 23.8106 M54.7653 21.4307 L47.6232 21.4307 L47.6232 23.8106 L45.2409 23.8106 L45.2409 21.4307 L42.861 21.4307 L42.861 19.0484 L54.7653 19.0484 L54.7653 21.4307 M52.3854 30.9549 L52.3854 28.5727 L57.1476 28.5727 L57.1476 26.1928 L54.7653 26.1928 L54.7653 21.4307 L57.1476 21.4307 L57.1476 23.8106 L59.5275 23.8106 L59.5275 30.9549 L57.1476 30.9549 L57.1476 33.3348 L59.5275 33.3348 L59.5275 38.0969 L57.1476 38.0969 L57.1476 35.717 L54.7653 35.717 L54.7653 30.9549 L52.3854 30.9549 M52.3854 40.4791 L52.3854 38.0969 L54.7653 38.0969 L54.7653 40.4791 L52.3854 40.4791 M16.668 38.0969 L16.668 40.4791 L14.2868 40.4791 L14.2868 38.0969 L16.668 38.0969 M16.668 35.717 L14.2868 35.717 L14.2868 33.3348 L16.668 33.3348 L16.668 35.717 M21.4302 30.9549 L14.2868 30.9549 L14.2868 28.5727 L19.0491 28.5727 L19.0491 26.1928 L26.1924 26.1928 L26.1924 28.5727 L28.5735 28.5727 L28.5735 23.8106 L26.1924 23.8106 L26.1924 21.4307 L28.5735 21.4307 L28.5735 19.0484 L33.3366 19.0484 L33.3366 14.2863 L35.7165 14.2863 L35.7165 21.4307 L33.3366 21.4307 L33.3366 26.1928 L30.9543 26.1928 L30.9543 28.5727 L33.3366 28.5727 L33.3366 26.1928 L35.7165 26.1928 L35.7165 33.3348 L33.3366 33.3348 L33.3366 30.9549 L26.1924 30.9549 L26.1924 33.3348 L33.3366 33.3348 L33.3366 35.717 L28.5735 35.717 L28.5735 40.4791 L21.4302 40.4791 L21.4302 42.859 L19.0491 42.859 L19.0491 38.0969 L16.668 38.0969 L16.668 35.717 L21.4302 35.717 L21.4302 38.0969 L26.1924 38.0969 L26.1924 35.717 L21.4302 35.717 L21.4302 30.9549 L23.8113 30.9549 L23.8113 28.5727 L21.4302 28.5727 L21.4302 30.9549 M28.5735 19.0484 L26.1924 19.0484 L26.1924 16.6686 L28.5735 16.6686 L28.5735 19.0484 M28.5735 16.6686 L28.5735 11.9065 L33.3366 11.9065 L33.3366 14.2863 L30.9543 14.2863 L30.9543 16.6686 L28.5735 16.6686 M35.7165 26.1928 L35.7165 23.8106 L38.0988 23.8106 L38.0988 26.1928 L35.7165 26.1928 M38.0988 26.1928 L45.2409 26.1928 L45.2409 30.9549 L42.861 30.9549 L42.861 33.3348 L45.2409 33.3348 L45.2409 30.9549 L47.6232 30.9549 L47.6232 33.3348 L50.0031 33.3348 L50.0031 30.9549 L52.3854 30.9549 L52.3854 35.717 L50.0031 35.717 L50.0031 40.4791 L52.3854 40.4791 L52.3854 42.859 L50.0031 42.859 L50.0031 45.2413 L52.3854 45.2413 L52.3854 47.6211 L50.0031 47.6211 L50.0031 50.0034 L52.3854 50.0034 L52.3854 47.6211 L54.7653 47.6211 L54.7653 45.2413 L52.3854 45.2413 L52.3854 42.859 L59.5275 42.859 L59.5275 59.5276 L45.2409 59.5276 L45.2409 57.1453 L42.861 57.1453 L42.861 54.7655 L50.0031 54.7655 L50.0031 52.3832 L47.6232 52.3832 L47.6232 50.0034 L45.2409 50.0034 L45.2409 52.3832 L40.4787 52.3832 L40.4787 57.1453 L33.3366 57.1453 L33.3366 54.7655 L38.0988 54.7655 L38.0988 50.0034 L33.3366 50.0034 L33.3366 47.6211 L38.0988 47.6211 L38.0988 42.859 L35.7165 42.859 L35.7165 40.4791 L38.0988 40.4791 L38.0988 38.0969 L42.861 38.0969 L42.861 35.717 L38.0988 35.717 L38.0988 38.0969 L33.3366 38.0969 L33.3366 35.717 L35.7165 35.717 L35.7165 33.3348 L38.0988 33.3348 L38.0988 30.9549 L40.4787 30.9549 L40.4787 28.5727 L38.0988 28.5727 L38.0988 26.1928 M47.6232 30.9549 L47.6232 28.5727 L50.0031 28.5727 L50.0031 30.9549 L47.6232 30.9549 M42.861 57.1453 L42.861 59.5276 L40.4787 59.5276 L40.4787 57.1453 L42.861 57.1453 M33.3366 47.6211 L30.9543 47.6211 L30.9543 50.0034 L28.5735 50.0034 L28.5735 45.2413 L30.9543 45.2413 L30.9543 42.859 L28.5735 42.859 L28.5735 40.4791 L33.3366 40.4791 L33.3366 42.859 L35.7165 42.859 L35.7165 45.2413 L33.3366 45.2413 L33.3366 47.6211 M47.6232 40.4791 L40.4787 40.4791 L40.4787 47.6211 L47.6232 47.6211 L47.6232 40.4791 M57.1476 52.3832 L54.7653 52.3832 L54.7653 54.7655 L52.3854 54.7655 L52.3854 57.1453 L57.1476 57.1453 L57.1476 52.3832 M42.861 42.859 L45.2409 42.859 L45.2409 45.2413 L42.861 45.2413 L42.861 42.859 M0 59.5276 L0 42.859 L16.668 42.859 L16.668 59.5276 L0 59.5276 M14.2868 45.2413 L2.3811 45.2413 L2.3811 57.1453 L14.2868 57.1453 L14.2868 45.2413 M4.7622 54.7655 L4.7622 47.6211 L11.9057 47.6211 L11.9057 54.7655 L4.7622 54.7655 M23.8113 45.2413 L23.8113 42.859 L26.1924 42.859 L26.1924 45.2413 L23.8113 45.2413 M26.1924 52.3832 L30.9543 52.3832 L30.9543 54.7655 L28.5735 54.7655 L28.5735 59.5276 L19.0491 59.5276 L19.0491 57.1453 L26.1924 57.1453 L26.1924 52.3832 M23.8113 47.6211 L26.1924 47.6211 L26.1924 52.3832 L23.8113 52.3832 L23.8113 47.6211 M19.0491 54.7655 L19.0491 45.2413 L23.8113 45.2413 L23.8113 47.6211 L21.4302 47.6211 L21.4302 54.7655 L19.0491 54.7655 M0 19.0484 L2.3811 19.0484 L2.3811 21.4307 L0 21.4307 L0 19.0484 " copath="M0 16.6686 L0 0 L16.668 0 L16.668 16.6686 L0 16.6686 Z M14.2868 2.38225 L2.3811 2.38225 L2.3811 14.2863 L14.2868 14.2863 L14.2868 2.38225 Z M4.7622 11.9065 L4.7622 4.76211 L11.9057 4.76211 L11.9057 11.9065 L4.7622 11.9065 Z M42.861 16.6686 L42.861 0 L59.5275 0 L59.5275 16.6686 L42.861 16.6686 Z M57.1476 2.38225 L45.2409 2.38225 L45.2409 14.2863 L57.1476 14.2863 L57.1476 2.38225 Z M47.6232 11.9065 L47.6232 4.76211 L54.7653 4.76211 L54.7653 11.9065 L47.6232 11.9065 Z M14.2868 23.8106 L16.668 23.8106 L16.668 26.1928 L14.2868 26.1928 L14.2868 23.8106 Z M4.7622 28.5727 L4.7622 19.0484 L16.668 19.0484 L16.668 21.4307 L14.2868 21.4307 L14.2868 23.8106 L9.52441 23.8106 L9.52441 28.5727 L4.7622 28.5727 Z M7.14331 38.0969 L7.14331 40.4791 L4.7622 40.4791 L4.7622 38.0969 L7.14331 38.0969 Z M0 40.4791 L0 26.1928 L2.3811 26.1928 L2.3811 30.9549 L11.9057 30.9549 L11.9057 40.4791 L9.52441 40.4791 L9.52441 38.0969 L7.14331 38.0969 L7.14331 35.717 L9.52441 35.717 L9.52441 33.3348 L2.3811 33.3348 L2.3811 40.4791 L0 40.4791 Z M23.8113 7.14436 L26.1924 7.14436 L26.1924 9.52422 L23.8113 9.52422 L23.8113 7.14436 Z M26.1924 16.6686 L23.8113 16.6686 L23.8113 14.2863 L26.1924 14.2863 L26.1924 16.6686 Z M23.8113 16.6686 L23.8113 23.8106 L19.0491 23.8106 L19.0491 21.4307 L21.4302 21.4307 L21.4302 19.0484 L19.0491 19.0484 L19.0491 4.76211 L23.8113 4.76211 L23.8113 7.14436 L21.4302 7.14436 L21.4302 11.9065 L23.8113 11.9065 L23.8113 14.2863 L21.4302 14.2863 L21.4302 16.6686 L23.8113 16.6686 Z M38.0988 2.38225 L38.0988 0 L40.4787 0 L40.4787 2.38225 L38.0988 2.38225 Z M38.0988 11.9065 L38.0988 9.52422 L30.9543 9.52422 L30.9543 7.14436 L33.3366 7.14436 L33.3366 4.76211 L26.1924 4.76211 L26.1924 2.38225 L30.9543 2.38225 L30.9543 0 L33.3366 0 L33.3366 2.38225 L38.0988 2.38225 L38.0988 4.76211 L35.7165 4.76211 L35.7165 7.14436 L40.4787 7.14436 L40.4787 11.9065 L38.0988 11.9065 Z M38.0988 14.2863 L40.4787 14.2863 L40.4787 19.0484 L38.0988 19.0484 L38.0988 14.2863 Z M35.7165 14.2863 L35.7165 11.9065 L38.0988 11.9065 L38.0988 14.2863 L35.7165 14.2863 Z M47.6232 23.8106 L52.3854 23.8106 L52.3854 26.1928 L47.6232 26.1928 L47.6232 23.8106 Z M54.7653 21.4307 L47.6232 21.4307 L47.6232 23.8106 L45.2409 23.8106 L45.2409 21.4307 L42.861 21.4307 L42.861 19.0484 L54.7653 19.0484 L54.7653 21.4307 Z M52.3854 30.9549 L52.3854 28.5727 L57.1476 28.5727 L57.1476 26.1928 L54.7653 26.1928 L54.7653 21.4307 L57.1476 21.4307 L57.1476 23.8106 L59.5275 23.8106 L59.5275 30.9549 L57.1476 30.9549 L57.1476 33.3348 L59.5275 33.3348 L59.5275 38.0969 L57.1476 38.0969 L57.1476 35.717 L54.7653 35.717 L54.7653 30.9549 L52.3854 30.9549 Z M52.3854 40.4791 L52.3854 38.0969 L54.7653 38.0969 L54.7653 40.4791 L52.3854 40.4791 Z M16.668 38.0969 L16.668 40.4791 L14.2868 40.4791 L14.2868 38.0969 L16.668 38.0969 Z M16.668 35.717 L14.2868 35.717 L14.2868 33.3348 L16.668 33.3348 L16.668 35.717 Z M21.4302 30.9549 L14.2868 30.9549 L14.2868 28.5727 L19.0491 28.5727 L19.0491 26.1928 L26.1924 26.1928 L26.1924 28.5727 L28.5735 28.5727 L28.5735 23.8106 L26.1924 23.8106 L26.1924 21.4307 L28.5735 21.4307 L28.5735 19.0484 L33.3366 19.0484 L33.3366 14.2863 L35.7165 14.2863 L35.7165 21.4307 L33.3366 21.4307 L33.3366 26.1928 L30.9543 26.1928 L30.9543 28.5727 L33.3366 28.5727 L33.3366 26.1928 L35.7165 26.1928 L35.7165 33.3348 L33.3366 33.3348 L33.3366 30.9549 L26.1924 30.9549 L26.1924 33.3348 L33.3366 33.3348 L33.3366 35.717 L28.5735 35.717 L28.5735 40.4791 L21.4302 40.4791 L21.4302 42.859 L19.0491 42.859 L19.0491 38.0969 L16.668 38.0969 L16.668 35.717 L21.4302 35.717 L21.4302 38.0969 L26.1924 38.0969 L26.1924 35.717 L21.4302 35.717 L21.4302 30.9549 L23.8113 30.9549 L23.8113 28.5727 L21.4302 28.5727 L21.4302 30.9549 Z M28.5735 19.0484 L26.1924 19.0484 L26.1924 16.6686 L28.5735 16.6686 L28.5735 19.0484 Z M28.5735 16.6686 L28.5735 11.9065 L33.3366 11.9065 L33.3366 14.2863 L30.9543 14.2863 L30.9543 16.6686 L28.5735 16.6686 Z M35.7165 26.1928 L35.7165 23.8106 L38.0988 23.8106 L38.0988 26.1928 L35.7165 26.1928 Z M38.0988 26.1928 L45.2409 26.1928 L45.2409 30.9549 L42.861 30.9549 L42.861 33.3348 L45.2409 33.3348 L45.2409 30.9549 L47.6232 30.9549 L47.6232 33.3348 L50.0031 33.3348 L50.0031 30.9549 L52.3854 30.9549 L52.3854 35.717 L50.0031 35.717 L50.0031 40.4791 L52.3854 40.4791 L52.3854 42.859 L50.0031 42.859 L50.0031 45.2413 L52.3854 45.2413 L52.3854 47.6211 L50.0031 47.6211 L50.0031 50.0034 L52.3854 50.0034 L52.3854 47.6211 L54.7653 47.6211 L54.7653 45.2413 L52.3854 45.2413 L52.3854 42.859 L59.5275 42.859 L59.5275 59.5276 L45.2409 59.5276 L45.2409 57.1453 L42.861 57.1453 L42.861 54.7655 L50.0031 54.7655 L50.0031 52.3832 L47.6232 52.3832 L47.6232 50.0034 L45.2409 50.0034 L45.2409 52.3832 L40.4787 52.3832 L40.4787 57.1453 L33.3366 57.1453 L33.3366 54.7655 L38.0988 54.7655 L38.0988 50.0034 L33.3366 50.0034 L33.3366 47.6211 L38.0988 47.6211 L38.0988 42.859 L35.7165 42.859 L35.7165 40.4791 L38.0988 40.4791 L38.0988 38.0969 L42.861 38.0969 L42.861 35.717 L38.0988 35.717 L38.0988 38.0969 L33.3366 38.0969 L33.3366 35.717 L35.7165 35.717 L35.7165 33.3348 L38.0988 33.3348 L38.0988 30.9549 L40.4787 30.9549 L40.4787 28.5727 L38.0988 28.5727 L38.0988 26.1928 Z M47.6232 30.9549 L47.6232 28.5727 L50.0031 28.5727 L50.0031 30.9549 L47.6232 30.9549 Z M42.861 57.1453 L42.861 59.5276 L40.4787 59.5276 L40.4787 57.1453 L42.861 57.1453 Z M33.3366 47.6211 L30.9543 47.6211 L30.9543 50.0034 L28.5735 50.0034 L28.5735 45.2413 L30.9543 45.2413 L30.9543 42.859 L28.5735 42.859 L28.5735 40.4791 L33.3366 40.4791 L33.3366 42.859 L35.7165 42.859 L35.7165 45.2413 L33.3366 45.2413 L33.3366 47.6211 Z M47.6232 40.4791 L40.4787 40.4791 L40.4787 47.6211 L47.6232 47.6211 L47.6232 40.4791 Z M57.1476 52.3832 L54.7653 52.3832 L54.7653 54.7655 L52.3854 54.7655 L52.3854 57.1453 L57.1476 57.1453 L57.1476 52.3832 Z M42.861 42.859 L45.2409 42.859 L45.2409 45.2413 L42.861 45.2413 L42.861 42.859 Z M0 59.5276 L0 42.859 L16.668 42.859 L16.668 59.5276 L0 59.5276 Z M14.2868 45.2413 L2.3811 45.2413 L2.3811 57.1453 L14.2868 57.1453 L14.2868 45.2413 Z M4.7622 54.7655 L4.7622 47.6211 L11.9057 47.6211 L11.9057 54.7655 L4.7622 54.7655 Z M23.8113 45.2413 L23.8113 42.859 L26.1924 42.859 L26.1924 45.2413 L23.8113 45.2413 Z M26.1924 52.3832 L30.9543 52.3832 L30.9543 54.7655 L28.5735 54.7655 L28.5735 59.5276 L19.0491 59.5276 L19.0491 57.1453 L26.1924 57.1453 L26.1924 52.3832 Z M23.8113 47.6211 L26.1924 47.6211 L26.1924 52.3832 L23.8113 52.3832 L23.8113 47.6211 Z M19.0491 54.7655 L19.0491 45.2413 L23.8113 45.2413 L23.8113 47.6211 L21.4302 47.6211 L21.4302 54.7655 L19.0491 54.7655 Z M0 19.0484 L2.3811 19.0484 L2.3811 21.4307 L0 21.4307 L0 19.0484 Z" fillRule="0" gXpos="1077.47566184077" gYpos="340.499917795266" gWidth="5829.5876714384" gHeight="1790.06113735246" LAYER="0"/>
+        <PAGEOBJECT XPOS="163.213228346457" YPOS="354.353385826772" OwnPage="0" ItemID="1094080889" PTYPE="4" WIDTH="136.8" HEIGHT="65.6730708661418" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="2" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L136.8 0 L136.8 65.6731 L0 65.6731 L0 0 Z" copath="M0 0 L136.8 0 L136.8 65.6731 L0 65.6731 L0 0 Z" gXpos="163.213228346457" gYpos="354.353385826772" gWidth="0" gHeight="0" GRExtM="3" GRTYPM="1" GRSTARTXM="0" GRSTARTYM="0" GRENDXM="136.8" GRENDYM="0" GRFOCALXM="0" GRFOCALYM="0" GRSCALEM="1" GRSKEWM="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle LINESP="1" ParagraphEffectOffset="0" ParagraphEffectIndent="0" DROP="0" Bullet="0" Numeration="0"/>
+                <ITEXT FONT="Arial Bold" FONTSIZE="12" FCOLOR="Primary purple" FSHADE="100" CH="TO DISCOVER"/>
+                <para PARENT="Default Paragraph Style"/>
+                <ITEXT FONT="Arial Bold" FCOLOR="White" FSHADE="100" CH="MORE RESOURCES"/>
+                <para PARENT="Default Paragraph Style"/>
+                <ITEXT FONT="Arial Bold" FCOLOR="White" FSHADE="100" CH="AND LEARN, VISIT"/>
+                <para PARENT="Default Paragraph Style"/>
+                <ITEXT FONT="Arial Bold" FCOLOR="Yellow" FSHADE="100" CH="BITCOIN.ROCKS"/>
+                <trail PARENT="Default Paragraph Style"/>
+            </StoryText>
+            <M_CSTOP RAMP="0" NAME="Black" SHADE="100" TRANS="1"/>
+            <M_CSTOP RAMP="1" NAME="Black" SHADE="100" TRANS="1"/>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="431.213228346457" YPOS="80.0050393700788" OwnPage="0" ItemID="1094123385" PTYPE="4" WIDTH="228.822677165355" HEIGHT="220.013858267717" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L228.823 0 L228.823 220.014 L0 220.014 L0 0 Z" copath="M0 0 L228.823 0 L228.823 220.014 L0 220.014 L0 0 Z" gXpos="431.213228346457" gYpos="80.005039370079" gWidth="0" gHeight="0" GRExtM="3" GRTYPM="1" GRSTARTXM="0" GRSTARTYM="0" GRENDXM="228.822677165355" GRENDYM="0" GRFOCALXM="0" GRFOCALYM="0" GRSCALEM="1" GRSKEWM="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle LINESP="40" ParagraphEffectOffset="0" ParagraphEffectIndent="0" DROP="0" Bullet="0" Numeration="0" FONT="Arial Black Regular" FONTSIZE="40" FCOLOR="White"/>
+                <ITEXT FONT="Arial Black Regular" FONTSIZE="40" FCOLOR="Yellow" CH="BITCOIN"/>
+                <para LINESP="40"/>
+                <ITEXT FONT="Arial Black Regular" FONTSIZE="40" FCOLOR="Mid grey" CH="INTRO"/>
+                <para LINESP="40"/>
+                <ITEXT FONT="Arial Black Regular" FONTSIZE="40" FCOLOR="White" CH="FOR CURIOUS"/>
+                <para LINESP="40"/>
+                <ITEXT FONT="Arial Black Regular" FONTSIZE="40" FCOLOR="Primary purple" CH="MINDS"/>
+                <breakframe/>
+                <trail LINESP="40"/>
+            </StoryText>
+            <M_CSTOP RAMP="0" NAME="Black" SHADE="100" TRANS="1"/>
+            <M_CSTOP RAMP="1" NAME="Black" SHADE="100" TRANS="1"/>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="431.213228346457" YPOS="381.044409448819" OwnPage="0" ItemID="1094117753" PTYPE="4" WIDTH="148.817637795276" HEIGHT="38.9820472440946" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="2" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L148.818 0 L148.818 38.982 L0 38.982 L0 0 Z" copath="M0 0 L148.818 0 L148.818 38.982 L0 38.982 L0 0 Z" gXpos="431.213228346457" gYpos="381.044409448819" gWidth="0" gHeight="0" GRExtM="3" GRTYPM="1" GRSTARTXM="0" GRSTARTYM="0" GRENDXM="148.817637795276" GRENDYM="0" GRFOCALXM="0" GRFOCALYM="0" GRSCALEM="1" GRSKEWM="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle LINESP="1" ParagraphEffectOffset="0" ParagraphEffectIndent="0" DROP="0" Bullet="0" Numeration="0"/>
+                <ITEXT FONT="Arial Bold" FCOLOR="Mid2 grey" FSHADE="100" CH="BONUS PREFACE:"/>
+                <breakline/>
+                <ITEXT FONT="Arial Bold" FCOLOR="White" FSHADE="100" CH="DEBUNKING BITCOIN FUD"/>
+                <trail PARENT="Default Paragraph Style"/>
+            </StoryText>
+            <M_CSTOP RAMP="0" NAME="Black" SHADE="100" TRANS="1"/>
+            <M_CSTOP RAMP="1" NAME="Black" SHADE="100" TRANS="1"/>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="746.449448818898" YPOS="52.5996850393703" OwnPage="0" ItemID="1094109049" PTYPE="4" WIDTH="204.094488188976" HEIGHT="367.426771653544" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L204.094 0 L204.094 367.427 L0 367.427 L0 0 Z" copath="M0 0 L204.094 0 L204.094 367.427 L0 367.427 L0 0 Z" gXpos="746.449448818898" gYpos="52.5996850393703" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle FONTSIZE="11"/>
+                <ITEXT FONT="Arial Bold" FONTSIZE="11" CH="Bitcoin is just speculation"/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="The perception of Bitcoin as merely speculative is a temporary phase during its monetization process, similar to how early internet stocks were &quot;speculative&quot; before becoming infrastructure. As adoption grows and volatility decreases, Bitcoin increasingly serves as practical money. Life priced in bitcoin gets cheaper over time, reflecting true technological progress."/>
+                <para/>
+                <para/>
+                <ITEXT FONT="Arial Bold" FONTSIZE="11" CH="Bitcoin has no intrinsic value"/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Nor any other fiat currency, since it is continuously printed by governments without any countervalue. Bitcoin's value comes from its monetary properties: scarcity, durability, portability, divisibility, and verifiability. It's backed by energy, mathematics, and the most powerful computing network ever created."/>
+                <para/>
+                <para/>
+                <ITEXT FONT="Arial Bold" FONTSIZE="11" CH="You can't buy coffee with Bitcoin"/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="You actually can, many do that."/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="The Lightning Network enables instant bitcoin payments for pennies or free, settling in seconds globally. Thousands of merchants worldwide already accept Lightning payments, from coffee shops to online stores, with adoption accelerating rapidly every day."/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1020.21732283465" YPOS="52.5996850393701" OwnPage="0" ItemID="1116071289" PTYPE="4" WIDTH="204.094488188976" HEIGHT="367.426771653544" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L204.094 0 L204.094 367.427 L0 367.427 L0 0 Z" copath="M0 0 L204.094 0 L204.094 367.427 L0 367.427 L0 0 Z" gXpos="1020.21732283465" gYpos="52.5996850393701" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle FONTSIZE="11"/>
+                <ITEXT FONT="Arial Bold" FONTSIZE="11" CH="Bitcoin wastes energy"/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Bitcoin uses energy productively to secure the most robust financial network ever created. It monetizes renewable energy that would otherwise be wasted, captures methane emissions converting them to less harmful CO2 at 99.89% efficiency, and funds electrical infrastructure worldwide. Mining uses 59.9% sustainable energy, higher than most industries."/>
+                <para/>
+                <para/>
+                <ITEXT FONT="Arial Bold" FONTSIZE="11" CH="Only criminals use Bitcoin"/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Only 1% of Bitcoin transactions involve illicit activity, compared to $2 trillion in fiat currency laundered annually. In 2020 alone, global banks were fined $10.4 billion for money laundering. Bitcoin's transparent public ledger actually makes crime harder, every transaction is permanently recorded and auditable."/>
+                <para/>
+                <para/>
+                <ITEXT FONT="Arial Bold" FONTSIZE="11" CH="But there are also other coins"/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Over 99% of cryptocurrencies are centrally controlled by founders who can manipulate supply and rules, and engage in pump-and-dump schemes to enrich themself. They lack Bitcoin's network effects, security, and decentralization. Only Bitcoin has no owner, a fixed 21 million supply, and global consensus."/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="162.83905511811" YPOS="517.79905511811" OwnPage="1" ItemID="1115999609" PTYPE="4" WIDTH="206.929133858268" HEIGHT="367.426771653544" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L206.929 0 L206.929 367.427 L0 367.427 L0 0 Z" copath="M0 0 L206.929 0 L206.929 367.427 L0 367.427 L0 0 Z" gXpos="162.839055118108" gYpos="517.79905511811" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle FONTSIZE="11"/>
+                <ITEXT FONTSIZE="11" CH="Bitcoin is money. It functions as real money across all three traditional definitions: store of value, unit of account, and medium of exchange. It's the first perfectly engineered currency with all the attributes that make money valuable, without any of the flaws. Bitcoin is a system of rules, not rulers, no government, organization, or person controls it."/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Built on energy, mathematics and cryptography, Bitcoin operates as an open network where anyone can participate without permission. "/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="It combines perfectly scarce supply, only 21 million will ever exist, instant global transferability, and complete security through proof of work."/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Unlike any currency before it, Bitcoin cannot be printed, inflated, or controlled by any central authority."/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Bitcoin enables borderless commerce, micropayments for content creators, instant remittances, and financial services for the unbanked. This is money working as intended, a tool for human cooperation and value exchange, not government control."/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="423.941417322836" YPOS="517.79905511811" OwnPage="1" ItemID="1109523833" PTYPE="4" WIDTH="206.929133858268" HEIGHT="367.426771653544" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L206.929 0 L206.929 367.427 L0 367.427 L0 0 Z" copath="M0 0 L206.929 0 L206.929 367.427 L0 367.427 L0 0 Z" gXpos="423.941417322836" gYpos="517.79905511811" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle FONTSIZE="11"/>
+                <ITEXT FONTSIZE="11" CH="We need Bitcoin because our current monetary system is fundamentally broken. Governments print money endlessly, stealing purchasing power from citizens through inflation. Since 2008, 70% of all dollars ever created have been printed, causing the dollar to lose 98% of its purchasing power since 1913."/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Bitcoin fixes this with its fixed supply of 21 million coins, no one can create more. This scarcity makes it deflationary: your purchasing power increases over time instead of decreasing. Technology naturally makes things cheaper through productivity gains, but inflation masks this progress. Bitcoin aligns with technological deflation."/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Money printing funds wars, corruption, and wealth inequality. Those closest to the &quot;money printer&quot; benefit most while workers struggle harder for less. Bitcoin levels the playing field with identical rules for everyone, no bailouts, no special privileges, no hidden theft of your time and labor."/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Bitcoin returns money to its true purpose: storing the fruits of your labor for future use, without losing value."/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="114.740787401575" YPOS="890.753879478556" OwnPage="1" ItemID="1108103545" PTYPE="4" WIDTH="272.447782214707" HEIGHT="29.4241725085797" FRTYPE="0" CLIPEDIT="0" ROT="270" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L272.448 0 L272.448 29.4242 L0 29.4242 L0 0 Z" copath="M0 0 L272.448 0 L272.448 29.4242 L0 29.4242 L0 0 Z" gXpos="114.740787401575" gYpos="890.753879478556" gWidth="0" gHeight="0" GRExtM="3" GRTYPM="1" GRSTARTXM="0" GRSTARTYM="0" GRENDXM="272.447782214706" GRENDYM="0" GRFOCALXM="0" GRFOCALYM="0" GRSCALEM="1" GRSKEWM="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle LINESP="1" ParagraphEffectOffset="0" ParagraphEffectIndent="0" DROP="0" Bullet="0" Numeration="0" FCOLOR="Yellow"/>
+                <ITEXT FONT="Arial Black Regular" FCOLOR="Yellow" FSHADE="100" CH="MONEY"/>
+                <trail PARENT="vertical titles" LINESPMode="0" ParagraphEffectOffset="0" ParagraphEffectIndent="0" DROP="0" Bullet="0" Numeration="0"/>
+            </StoryText>
+            <M_CSTOP RAMP="0" NAME="Black" SHADE="100" TRANS="1"/>
+            <M_CSTOP RAMP="1" NAME="Black" SHADE="100" TRANS="1"/>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="114.740787401575" YPOS="899.625826771654" OwnPage="1" ItemID="1109397881" PTYPE="6" WIDTH="20.6929133858268" HEIGHT="16.2108532304608" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR="Yellow" PLINEART="1" path="M0 0 L20.6929 0 L20.6929 16.2109 L0 16.2109 L0 0 Z" copath="M0 0 L20.6929 0 L20.6929 16.2109 L0 16.2109 L0 0 Z" gXpos="114.740787401575" gYpos="899.625826771654" gWidth="0" gHeight="0" LAYER="0"/>
+        <PAGEOBJECT XPOS="710.015968503935" YPOS="890.753879478556" OwnPage="1" ItemID="1108187513" PTYPE="4" WIDTH="272.447782214707" HEIGHT="29.4241725085797" FRTYPE="0" CLIPEDIT="0" ROT="270" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L272.448 0 L272.448 29.4242 L0 29.4242 L0 0 Z" copath="M0 0 L272.448 0 L272.448 29.4242 L0 29.4242 L0 0 Z" gXpos="710.01596850394" gYpos="890.753879478556" gWidth="0" gHeight="0" GRExtM="3" GRTYPM="1" GRSTARTXM="0" GRSTARTYM="0" GRENDXM="272.447782214706" GRENDYM="0" GRFOCALXM="0" GRFOCALYM="0" GRSCALEM="1" GRSKEWM="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle LINESP="1" ParagraphEffectOffset="0" ParagraphEffectIndent="0" DROP="0" Bullet="0" Numeration="0" FCOLOR="Really dark grey"/>
+                <ITEXT FONT="Arial Black Regular" FCOLOR="Really dark grey" FSHADE="100" CH="HUMANITY"/>
+                <trail PARENT="vertical titles" LINESPMode="0" ParagraphEffectOffset="0" ParagraphEffectIndent="0" DROP="0" Bullet="0" Numeration="0"/>
+            </StoryText>
+            <M_CSTOP RAMP="0" NAME="Black" SHADE="100" TRANS="1"/>
+            <M_CSTOP RAMP="1" NAME="Black" SHADE="100" TRANS="1"/>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="710.015968503935" YPOS="899.625826771654" OwnPage="1" ItemID="1108786553" PTYPE="6" WIDTH="20.6929133858268" HEIGHT="16.9368653241431" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR="Really dark grey" PLINEART="1" path="M0 0 L20.6929 0 L20.6929 16.9369 L0 16.9369 L0 0 Z" copath="M0 0 L20.6929 0 L20.6929 16.9369 L0 16.9369 L0 0 Z" gXpos="710.01596850394" gYpos="899.625826771654" gWidth="0" gHeight="0" LAYER="0"/>
+        <PAGEOBJECT XPOS="759.106771653544" YPOS="517.79905511811" OwnPage="1" ItemID="1108780921" PTYPE="4" WIDTH="207.856155635207" HEIGHT="367.426771653544" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L207.856 0 L207.856 367.427 L0 367.427 L0 0 Z" copath="M0 0 L207.856 0 L207.856 367.427 L0 367.427 L0 0 Z" gXpos="759.106771653548" gYpos="517.79905511811" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle FONTSIZE="11"/>
+                <ITEXT FONTSIZE="11" CH="Bitcoin offers hope for billions living under authoritarian regimes and broken monetary systems. Over 4 billion people live under authoritarian rule, 1.6 billion face double-digit inflation, and 1.4 billion remain unbanked."/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="For women in oppressive countries, Bitcoin provides financial independence that men cannot control. For refugees, it's wealth they can carry in their memory across borders. For activists facing frozen bank accounts, it's financial freedom. For families sending remittances, it eliminates predatory fees, sending money globally for pennies."/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Bitcoin mining drives energy abundance by monetizing stranded renewable energy sources and capturing methane emissions from oil wells and landfills. It funds electrical infrastructure in remote African villages, bringing power, internet, and jobs to 600 million people without electricity."/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Bitcoin promotes peace by removing governments' ability to fund wars through money printing. It fosters prosperity by enabling a low time-preference society where people can build for generations, not just survive day-to-day."/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1007.65396850393" YPOS="890.753879478556" OwnPage="1" ItemID="1109567353" PTYPE="4" WIDTH="272.447782214707" HEIGHT="29.4241725085797" FRTYPE="0" CLIPEDIT="0" ROT="270" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L272.448 0 L272.448 29.4242 L0 29.4242 L0 0 Z" copath="M0 0 L272.448 0 L272.448 29.4242 L0 29.4242 L0 0 Z" gXpos="1007.65396850394" gYpos="890.753879478556" gWidth="0" gHeight="0" GRExtM="3" GRTYPM="1" GRSTARTXM="0" GRSTARTYM="0" GRENDXM="272.447782214706" GRENDYM="0" GRFOCALXM="0" GRFOCALYM="0" GRSCALEM="1" GRSKEWM="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle LINESP="1" ParagraphEffectOffset="0" ParagraphEffectIndent="0" DROP="0" Bullet="0" Numeration="0" FCOLOR="Primary purple"/>
+                <ITEXT FONT="Arial Black Regular" FCOLOR="Primary purple" FSHADE="100" CH="BUSINESS"/>
+                <trail PARENT="vertical titles" LINESPMode="0" ParagraphEffectOffset="0" ParagraphEffectIndent="0" DROP="0" Bullet="0" Numeration="0"/>
+            </StoryText>
+            <M_CSTOP RAMP="0" NAME="Black" SHADE="100" TRANS="1"/>
+            <M_CSTOP RAMP="1" NAME="Black" SHADE="100" TRANS="1"/>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1007.65396850393" YPOS="899.625826771654" OwnPage="1" ItemID="1109561721" PTYPE="6" WIDTH="20.6929133858268" HEIGHT="16.2954400999802" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR="Primary purple" PLINEART="1" path="M0 0 L20.6929 0 L20.6929 16.2954 L0 16.2954 L0 0 Z" copath="M0 0 L20.6929 0 L20.6929 16.2954 L0 16.2954 L0 0 Z" gXpos="1007.65396850394" gYpos="899.625826771654" gWidth="0" gHeight="0" LAYER="0"/>
+        <PAGEOBJECT XPOS="1056.74477165355" YPOS="517.79905511811" OwnPage="1" ItemID="1109473657" PTYPE="4" WIDTH="201.259842519685" HEIGHT="367.426771653544" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L201.26 0 L201.26 367.427 L0 367.427 L0 0 Z" copath="M0 0 L201.26 0 L201.26 367.427 L0 367.427 L0 0 Z" gXpos="1056.74477165355" gYpos="517.79905511811" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle FONTSIZE="11"/>
+                <ITEXT FONTSIZE="11" CH="For businesses, shops, and restaurants, Bitcoin offers immediate cost savings. If you accept credit cards, you're paying 3% or more per transaction. Bitcoin's Lightning Network reduces fees to nearly zero. You could offer customers a 2% discount for paying with Bitcoin and still save money."/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Payment settlement is instant, not the 2-5 business days with credit cards. No chargebacks, no waiting. Your cash flow improves immediately."/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Setup is simple: download a payment app, generate a QR code, start accepting payments. No special hardware needed, just a smartphone."/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Bitcoin is completely legal and mainstream, accounting practices exist for bitcoin holdings, and businesses can integrate it alongside existing financial systems without disruption."/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="11" CH="Early adopters gain marketing advantages, attracting tech-savvy customers and standing out from competitors. As adoption grows, accepting bitcoin positions your business at the payment revolution's forefront while protecting against inflation."/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="594.920252176536" YPOS="413.88094488189" OwnPage="0" ItemID="1109468025" PTYPE="5" WIDTH="100.856173020314" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR2="Black" PLINEART="1" path="" gXpos="594.920252176536" gYpos="413.88094488189" gWidth="0" gHeight="0" LAYER="0"/>
+        <PAGEOBJECT XPOS="594.920252176536" YPOS="415.434330708661" OwnPage="0" ItemID="1108773753" PTYPE="12" WIDTH="124.837986286396" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" ANNAME="Group1" groupWidth="124.837986286396" groupHeight="1" groupClips="1" path="M0 0 L124.838 0 L124.838 1 L0 1 L0 0 Z" copath="M0 0 L124.838 0 L124.838 1 L0 1 L0 0 Z" gXpos="594.920252176536" gYpos="415.434330708661" gWidth="0" gHeight="0" LAYER="0">
+            <PAGEOBJECT XPOS="594.920252176536" YPOS="413.88094488189" OwnPage="0" ItemID="1108770681" PTYPE="5" WIDTH="100.856173020314" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" SHADE="0" PCOLOR2="Mid grey" PLINEART="1" path="" gXpos="0" gYpos="0.5" gWidth="124.837986286396" gHeight="1" LAYER="0"/>
+            <PAGEOBJECT XPOS="695.776220472441" YPOS="413.88094488189" OwnPage="0" ItemID="1108765049" PTYPE="5" WIDTH="23.9820179904906" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" SHADE="0" PCOLOR2="Really dark grey" PLINEART="1" path="" gXpos="100.855968295905" gYpos="0.5" gWidth="124.837986286396" gHeight="1" LAYER="0"/>
+        </PAGEOBJECT>
+    </DOCUMENT>
+</SCRIBUSUTF8NEW>
